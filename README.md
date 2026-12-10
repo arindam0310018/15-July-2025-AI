@@ -21,7 +21,7 @@ This Repository contains __All About AI__. List follows below:-
 | 12. | __M365-Copilot-Basic-Vs-Premium__ | https://github.com/arindam0310018/15-July-2025-AI/tree/main/12-M365-Copilot-Basic-Vs-Premium |
 | 13. | __M365-Agent-Access-Factors-Copilot-Basic__ | https://github.com/arindam0310018/15-July-2025-AI/blob/main/13-M365-Agent-Access-Factors-Copilot-Basic |
 | 14. | __M365-Copilot-Whats-NEW__ | https://github.com/arindam0310018/15-July-2025-AI/tree/main/14-M365-Copilot-Whats-NEW |
-| 15. | __Useful-Prompt__ |  |
+| 15. | __Useful-Prompt__ | https://github.com/arindam0310018/15-July-2025-AI/tree/main/15-Useful-Prompts |
 
 
 | SCAN ME:- |
