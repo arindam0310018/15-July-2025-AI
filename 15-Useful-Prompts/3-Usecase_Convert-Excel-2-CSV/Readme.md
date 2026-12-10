@@ -4,7 +4,9 @@
 | --------- |
 
 ```
-Attached is an Excel file. Convert it to a semicolon-separated CSV (;) while preserving all data, columns, and records exactly as provided. Generate a downloadable CSV file and confirm the total number of records converted.
+Attached is an Excel file.
+Convert it to a semicolon-separated CSV (;) while preserving all data, columns, and records exactly as provided.
+Generate a downloadable CSV file and confirm the total number of records converted.
 ```
 
 | Detailed Copilot Prompt:- |
