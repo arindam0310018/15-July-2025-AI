@@ -7,7 +7,9 @@
 
 | Detailed Copilot Prompt:- |
 | --------- |
-| When an Excel file is uploaded:
+
+```
+When an Excel file is uploaded:
 - Read all records from the workbook.
 - Convert the data to a semicolon-separated CSV (;).
 - Preserve the original structure and values.
@@ -18,4 +20,5 @@ Return:
   - Input record count
   - Output record count
   - Validation status (Success/Failed)
-  - Download link to the generated CSV file |
+  - Download link to the generated CSV file
+```
